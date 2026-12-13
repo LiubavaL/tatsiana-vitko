@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "chakra-ui": {
-      "command": "pnpm",
-      "args": ["dlx", "@chakra-ui/react-mcp"]
-    }
-  }
-}
