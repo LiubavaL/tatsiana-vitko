@@ -16,7 +16,10 @@
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "typegen": "chakra typegen theme/index.ts",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "@chakra-ui/react": "^3.24.2",
@@ -27,6 +30,7 @@
     "@payloadcms/richtext-lexical": "3.43.0",
     "@payloadcms/translations": "3.43.0",
     "@payloadcms/ui": "3.43.0",
+    "clsx": "2.1.1",
     "cross-env": "^7.0.3",
     "framer-motion": "^12.23.26",
     "graphql": "^16.8.1",
@@ -37,11 +41,13 @@
     "react-dom": "19.1.0",
     "react-icons": "^5.5.0",
     "sharp": "0.32.6",
-    "zustand": "^5.0.11",
-    "clsx": "2.1.1"
+    "zustand": "^5.0.11"
   },
   "devDependencies": {
+    "@chakra-ui/cli": "^3.38.0",
     "@eslint/eslintrc": "^3.2.0",
+    "@storybook/addon-docs": "^11.0.5",
+    "@storybook/nextjs-vite": "^11.0.5",
     "@svgr/webpack": "^8.1.0",
     "@types/node": "^22.5.4",
     "@types/react": "19.1.0",
@@ -49,7 +55,9 @@
     "eslint": "^9.16.0",
     "eslint-config-next": "15.3.0",
     "prettier": "^3.4.2",
-    "typescript": "5.7.3"
+    "storybook": "^11.0.5",
+    "typescript": "5.7.3",
+    "vite": "^8.4.2"
   },
   "engines": {
     "node": ">=20.9.0",
