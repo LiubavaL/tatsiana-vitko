@@ -1,9 +1,10 @@
 'use client'
 
-import { ChakraProvider, defaultSystem, Dialog, Portal } from '@chakra-ui/react'
+import { ChakraProvider, Dialog, Portal } from '@chakra-ui/react'
 import { ColorModeProvider, type ColorModeProviderProps } from './color-mode'
 import { useModal } from '@/store/modal'
 import { modalMap } from '../modals/registry'
+import { system } from 'theme'
 
 export function Provider(props: ColorModeProviderProps) {
   const openModals = useModal((state) => state.openModals)
@@ -11,7 +12,7 @@ export function Provider(props: ColorModeProviderProps) {
 
   return (
     <>
-      <ChakraProvider value={defaultSystem}>
+      <ChakraProvider value={system}>
         <ColorModeProvider {...props} />
         {openModals.map(({ id, data }) => {
           const ModalComponent = modalMap[id]
